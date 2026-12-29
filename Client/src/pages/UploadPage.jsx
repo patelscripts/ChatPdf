@@ -205,7 +205,7 @@ export function UploadPage() {
   }
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+    <div className="mx-auto max-w-7xl overflow-x-hidden px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
       <div role="status" aria-live="polite" className="visually-hidden">
         {announcement}
       </div>
@@ -246,7 +246,7 @@ export function UploadPage() {
       {/* Main Split Grid */}
       <div className="mt-8 grid gap-6 lg:grid-cols-12">
         {/* Left Column */}
-        <div className="space-y-6 lg:col-span-7">
+        <div className="min-w-0 space-y-6 lg:col-span-7">
           {/* Drag & Drop Upload Zone */}
           <section aria-labelledby="upload-zone-heading">
             <h2 id="upload-zone-heading" className="sr-only">
@@ -473,7 +473,7 @@ export function UploadPage() {
         </div>
 
         {/* Right Column: RAG Chat */}
-        <aside className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface-elevated lg:sticky lg:top-20 lg:col-span-5 lg:h-[calc(100dvh-13rem)] lg:min-h-[520px]">
+        <aside className="flex h-[calc(100dvh-8rem)] min-h-[520px] min-w-0 flex-col overflow-hidden rounded-2xl border border-line bg-surface-elevated lg:sticky lg:top-20 lg:col-span-5 lg:h-[calc(100dvh-13rem)]">
           <div className="border-b border-line bg-surface px-4 py-3.5">
             <div className="flex items-center justify-between gap-2">
               <div className="flex min-w-0 items-center gap-2.5">
