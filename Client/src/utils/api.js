@@ -1,4 +1,5 @@
-export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+export const API_URL =
+  import.meta.env.VITE_API_URL || 'https://chatpdf-1s1a.onrender.com/api'
 const TOKEN_KEY = 'talkpdf_token'
 
 export function getToken() {
